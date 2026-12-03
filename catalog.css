@@ -1,0 +1,245 @@
+.header-caption{text-decoration:none;border-radius:6px;padding:7px 11px;background:#fff6ef}.catalog{max-width:1280px;padding:55px 50px 80px;margin:auto}.catalog-heading{position:relative;margin-bottom:50px}.catalog-heading h1{font-size:42px}.catalog-count{display:inline-block;padding:6px 13px;border-radius:6px;background:#1b4937;color:white;font-size:13px;margin-top:8px}.catalog-group{margin-top:40px}.catalog-group h2{font-size:23px;margin-bottom:18px}.catalog-group h2 span{font-size:13px;font-weight:400;margin-left:8px}.catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.content-card{position:relative;display:flex;flex-direction:column;text-decoration:none;color:#000;background:white;border:1px solid #eadfd5;border-radius:14px;padding:24px 26px;min-height:213px;transition:box-shadow .2s,border-color .2s}.content-card:hover{border-color:#1b4937;box-shadow:0 5px 18px #1b493710}.content-card:focus-visible,select:focus-visible{outline:3px solid #1b4937;outline-offset:4px}.card-number{font-size:12px;font-weight:700;margin-bottom:12px;color:#000}.content-card h3{font-size:20px;letter-spacing:-.7px;line-height:1.45;margin:0 0 18px;padding-right:10px;word-break:keep-all}.content-card p{font-size:12px;line-height:1.8;white-space:pre-line}.content-card h3+p{margin-top:auto}.card-arrow{position:absolute;right:23px;top:20px;font-size:19px}.content-picker{margin-bottom:30px}.content-picker label{display:block;font-size:11px;font-weight:700;margin-bottom:7px}.content-picker select{width:100%;font:inherit;font-size:12px;padding:11px 25px 11px 10px;border:1px solid #d5c4b4;border-radius:6px;background:#fff;color:#000;text-overflow:ellipsis}.layout aside{position:static}.layout h1{overflow-wrap:anywhere;word-break:keep-all;font-size:34px}.tags span{white-space:pre-line;font-size:12px;line-height:1.8}.extra-meta{margin:20px 0}.extra-meta b{font-size:11px}.extra-meta p{font-size:12px;line-height:1.9;white-space:pre-line;margin-top:5px}.goal p{white-space:pre-line}.scene-heading{padding:24px 30px 19px}.scene-heading h2{margin:0}.stage+.stage{border-top:1px solid #eee}.stage-heading{padding:25px 30px 0}.stage-heading h3{font-size:15px;line-height:1.8;margin:0 0 14px;white-space:pre-line;font-weight:700}.context{grid-template-columns:30px minmax(0,1fr)}.context p{white-space:pre-line}.variant-title{font-size:25px;margin:35px 0 20px}.condition{font-size:13px;font-weight:700;margin:23px 0 13px 59px;white-space:pre-line}.support{white-space:pre-line}.source-figure{margin:24px 0 28px 59px;max-width:410px}.source-figure img{display:block;max-width:100%;height:auto;border-radius:5px}.source-figure a{display:block;width:fit-content}.research-guide{background:#fff;border:1px solid #eadfd5;border-radius:14px;padding:28px;margin:30px 0}.research-guide h2{font-size:20px;margin:0 0 16px;white-space:pre-line}.research-guide p,.original-note{font-size:12px;line-height:1.9;white-space:pre-line;margin:15px 0}.table-scroll{overflow:auto}.research-guide table{border-collapse:collapse;width:100%;margin:20px 0;font-size:12px;line-height:1.85}.research-guide th,.research-guide td{text-align:left;vertical-align:top;border-bottom:1px solid #e3e3e3;padding:13px 10px;white-space:pre-line;word-break:keep-all}.research-guide th{background:#f6f6f6}.research-guide th:first-child,.research-guide td:first-child{width:60px;white-space:nowrap}.research-guide td:nth-child(2){width:28%}.content-pagination{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #e5d8ce;margin-top:35px;padding:22px 0}.content-pagination a{max-width:48%;font-size:12px;display:block;word-break:keep-all}.content-pagination a:last-child{text-align:right}.finish{display:flex;justify-content:space-between;align-items:center;padding:10px 0 25px}.finish a{margin:0}.finish button{font:inherit;font-size:12px;border:0;background:transparent;color:#000;cursor:pointer;padding:10px}.message .bubble{overflow-wrap:anywhere}.speaker strong{white-space:nowrap}.source-fragment{white-space:pre-line}
+@media(min-width:1500px){.layout{gap:85px}}@media(max-width:1000px){.catalog{padding:35px 30px 70px}.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.layout h1{font-size:30px}.stage-heading{padding:22px 25px 0}}@media(max-width:700px){.catalog{padding:30px 20px 60px}.catalog-heading{margin-bottom:30px}.catalog-heading h1{font-size:33px}.catalog-group{margin-top:30px}.catalog-grid{grid-template-columns:1fr}.content-card{min-height:170px;padding:22px}.content-card h3{font-size:20px;margin-bottom:13px}.catalog-group h2{font-size:21px}.layout{padding:23px 17px}.layout h1{font-size:30px}.layout aside .goal{display:block;margin:23px 0 15px;padding:17px 0}.goal p{font-size:13px}.goal .component{font-size:12px}.extra-meta{margin:15px 0}.extra-meta p{font-size:12px}.content-picker{margin-bottom:25px}.content-picker select{font-size:14px}.speakers{gap:14px;margin:25px 0 0}.speaker{gap:6px}.speaker strong{font-size:12px}.reading-guide{padding-bottom:25px}.stage-heading{padding:20px 18px 0}.stage-heading h3{font-size:14px}.scene-heading{padding:20px 18px 16px}.condition{margin-left:45px;font-size:12px}.source-figure{margin:20px 0 25px 45px}.research-guide{padding:20px 17px}.research-guide h2{font-size:18px}.research-guide table{font-size:11px;min-width:400px}.variant-title{font-size:23px}.content-pagination{display:flex;overflow:visible;margin:28px 0 12px;gap:15px}.content-pagination a{white-space:normal;flex-shrink:1}.tags span{font-size:12px}.support,.context,.ending{font-size:12px}.name{font-size:12px}.message.child .bubble{font-size:14px}.header-caption{font-size:11px}main>footer{font-size:11px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.content-card{transition:none}}
+.dialogue-label{margin:8px 0 -10px 59px;font-size:10px;line-height:1.3;white-space:pre-line}.dialogue-label+.message{margin-top:14px}@media(max-width:700px){.dialogue-label{margin-left:45px}}
+
+.emotion-cards {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 18px 59px;
+}
+
+.emotion-cards img {
+  width: 88px;
+  height: auto;
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+@media (max-width: 700px) {
+  .emotion-cards {
+    margin-left: 0;
+  }
+
+  .emotion-cards img {
+    width: 70px;
+  }
+}
+
+.source-figure.race-illustration img {
+  width: 280px;
+}
+
+.source-figure.race-scenes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 8px;
+  max-width: 488px;
+}
+
+.race-scenes img {
+  width: 100%;
+}
+
+.source-figure.compact-illustrations {
+  max-width: 448px;
+}
+
+.source-figure.judge-ending img {
+  width: 220px;
+}
+
+.source-figure.outdoor-board {
+  max-width: 456.3px;
+}
+
+.source-figure.outdoor-board img {
+  width: 456.3px;
+}
+
+.source-figure.health-template img,
+.source-figure.fire-scene img {
+  width: 220px;
+}
+
+.source-figure.fire-handout img {
+  width: 264px;
+}
+
+.source-figure.book-cover {
+  max-width: 520px;
+}
+
+.source-figure.book-cover img {
+  width: 400px;
+}
+
+.context.day-details {
+  grid-template-columns: max-content minmax(0, 1fr);
+  background: #f5f5f5;
+  border-radius: 8px;
+  margin-top: 12px;
+  padding: 12px;
+}
+
+.context.day-intro-context {
+  grid-template-columns: max-content minmax(0, 1fr);
+}
+
+.context.day-intro-context > b {
+  white-space: nowrap;
+}
+
+.source-figure.brushing-prep img {
+  width: 335.4px;
+}
+
+.source-figure.brushing-practice img {
+  width: 306.6px;
+}
+
+.source-figure.cleanup-start img {
+  width: 287.3px;
+}
+
+.source-figure.meal-prep img {
+  width: 309.6px;
+}
+
+.source-figure.meal-start img {
+  width: 353.16px;
+}
+
+.support.meal-lyrics {
+  color: #666;
+  font-size: 0.72rem;
+  font-style: italic;
+  white-space: pre-line;
+}
+
+/* 교사 말풍선: 살구색 */
+.setup .teacher-copy{background:#fcebdd}
+
+/* 물리적 지원 로봇(설계안) 보조 정보: 회색 실선 + 진회색 글씨 — scripts/build-support-robot.py 의 ENABLED 활동에만 표시 */
+.support-robot{margin:10px 0 16px 59px;padding:1px 0 1px 13px;border-left:2px solid #a3a39c;color:#000}
+.support-robot-label{margin:0 0 3px;font-size:11.5px;font-weight:600;color:#222;display:flex;align-items:center;gap:6px}
+.support-robot-label span{font-size:10px;font-weight:400;color:#74746e}
+.support-robot-label span::before{content:"·";margin-right:6px}
+.support-robot-text{font-size:12px;line-height:1.85;color:#000;white-space:pre-line;word-break:keep-all}
+.support-robot-key{display:flex;align-items:center;gap:8px}
+.support-robot-swatch{width:0;height:28px;margin:0 19px 0 19px;border-left:2px solid #a3a39c;flex-shrink:0}
+.support-robot-key strong{color:#1c1c1a}
+.support-robot-key small{display:inline-block;margin-left:4px;font-size:10px;font-weight:400;color:#74746e}
+@media(max-width:600px){.support-robot{margin-left:45px}}
+
+/* 로봇 동작·위치 등 보조 설명 글자 크기 통일 (전체 활동) */
+.support{font-size:12px;border-left-color:#a3a39c}
+
+/* 소셜로봇·유아 말풍선 글자 축소 (2026-11-27, 2차) */
+.message .bubble{font-size:15px}
+.message.child .bubble{font-size:14px}
+@media(max-width:1000px){.message .bubble{font-size:14.5px}.message.child .bubble{font-size:13.5px}}
+@media(max-width:700px){.message .bubble{font-size:13.5px}.message.child .bubble{font-size:12.5px}}
+/* 소셜로봇·유아 말풍선 굵게 (2026-11-27) */
+.message .bubble{font-weight:600}
+/* 마음카드·감정씨앗 변화 카드 이미지 확대 (2026-11-27): 88→98px, 모바일 70→78px */
+.emotion-cards img{width:98px}
+@media(max-width:700px){.emotion-cards img{width:78px}}
+/* 동화 속 모험·꼬마 판사 삽화 10% 확대 (2026-11-27) */
+.source-figure.race-illustration img{width:308px}
+.source-figure.race-scenes{max-width:537px}
+.source-figure.compact-illustrations{max-width:493px}
+.source-figure.judge-ending img{width:242px}
+/* 동화 속 모험 토끼 잠듦/깸 두 장 5% 축소 (2026-11-27) */
+.source-figure.race-scenes:not(.compact-illustrations){max-width:510px}
+/* 꼬마 판사: A|B 그림은 그대로, 나머지 그림 10% 확대 (2026-11-27) */
+@media(min-width:701px){
+.source-figure.compact-illustrations{max-width:none;grid-template-columns:auto auto;justify-content:start}
+.compact-illustrations img{width:243px}
+.compact-illustrations img[src$="candy-shop.png"],.compact-illustrations img[src$="helping-grandfather.png"]{width:267px}
+}
+.source-figure.judge-ending{max-width:none}
+.source-figure.judge-ending img{width:266px;max-width:100%}
+/* 분기 조건 제목: 앞뒤 줄바꿈 없이 한 줄로 */
+.branch-condition .source-fragment{white-space:normal}
+.add-brackets::before{content:"["}.add-brackets::after{content:"]"}
+.branch-condition{display:flex;flex-wrap:wrap}
+/* 교사의 발화 (예): 교사 박스 바로 아래, 작은 회색 기울임 글씨, 문장 단위 줄바꿈 */
+.teacher-example{margin:-10px 0 20px 76px;max-width:620px;font-size:12px;color:#5c5c57;line-height:1.85;font-style:italic;word-break:keep-all}
+.teacher-example .source-fragment{display:block;white-space:normal}
+.teacher-example .source-fragment:first-child{font-style:normal;font-weight:600;margin-bottom:2px}
+@media(max-width:700px){.teacher-example{margin-left:58px;font-size:11.5px}}
+/* 행복 빌어주기 그림 15% 확대 (2026-11-27): 292→336px */
+.source-figure img[src$="workbook/image3.png"],.source-figure img[src$="workbook/image4.png"]{width:336px}
+/* 책읽기 후 토의 활동: 촉진 질문 제목을 [ ] 굵은 제목으로 (바 없음) */
+.question-label{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
+.question-label .source-fragment{white-space:normal}
+.question-title::before{content:"["}.question-title::after{content:"]"}
+.question-note{font-size:12px;font-weight:400;color:#5c5c57}
+/* 책읽기 후 토의 활동 그림 두 장 같은 크기 (2026-11-27) */
+.source-figure img[src$="enhanced/reading-book-cover.png"],.source-figure img[src$="enhanced/reading-discussion.png"]{width:347px;max-width:100%}
+.source-figure.book-cover{max-width:410px}
+
+/* 나의 하루 이야기 그림 5% 확대 (2026-11-27) */
+.source-figure img[src$="workbook/image7.jpeg"]{width:331px;max-width:100%}
+.source-figure img[src$="workbook/image8.png"],.source-figure img[src$="workbook/image9.png"],.source-figure img[src$="workbook/image10.png"],.source-figure img[src$="workbook/image11.png"],.source-figure img[src$="workbook/image12.png"],.source-figure img[src$="workbook/image13.png"],.source-figure img[src$="workbook/image14.png"],.source-figure img[src$="workbook/image15.png"],.source-figure img[src$="workbook/image16.png"],.source-figure img[src$="workbook/image17.png"],.source-figure img[src$="workbook/image18.png"],.source-figure img[src$="workbook/image19.png"],.source-figure img[src$="workbook/image20.png"],.source-figure img[src$="workbook/image21.png"],.source-figure img[src$="workbook/image22.png"],.source-figure img[src$="workbook/image23.png"],.source-figure img[src$="workbook/image24.png"],.source-figure img[src$="workbook/image25.png"],.source-figure img[src$="workbook/image26.png"],.source-figure img[src$="workbook/image27.png"]{width:137px;max-width:100%}
+/* 양치지도 그림 확대 (2026-11-27): 335→345px, 307→316→325→335px */
+.source-figure.brushing-prep img{width:345px;max-width:100%}
+.source-figure.brushing-practice img{width:335px;max-width:100%}
+.question-label>.source-fragment{display:none}
+/* 정리 동기부여 그림 확대 (2026-11-27): 287→296→305px, 보정본 */
+.source-figure.cleanup-start img{width:305px;max-width:100%}
+/* 식사지도 및 운반 그림 두 장 같은 크기 (2026-11-27): 310·353px → 332px, 보정본 */
+.source-figure.meal-prep img,.source-figure.meal-start img{width:332px;max-width:100%}
+/* 식사지도 노래 가사 글자 (2026-11-27): 11.5→12.5→12px */
+.support.meal-lyrics{font-size:12px}
+/* [로봇 표정·동작] 보조 설명: 다른 보조 설명(• 위치 / • 로봇 표정 …)과 같은 형식 */
+.action-note .hide{display:none}
+.action-note .action-item{display:block}
+.action-note .action-item::before{content:"• "}
+/* 식사지도 두 번째 그림 3% 확대 (2026-11-27): 332→342px */
+.source-figure.meal-start img{width:342px;max-width:100%}
+/* 식사지도 첫 번째 그림 2% 축소 (2026-11-27): 332→325px */
+.source-figure.meal-prep img{width:325px;max-width:100%}
+/* 시연 영상 (2026-11-30) */
+.video-block{background:#fff;border:1px solid #e2e2de;border-radius:14px;padding:22px 24px 24px;margin:0 0 29px}
+.video-title{font-size:18px;margin:0 0 14px;letter-spacing:-.4px}
+.demo-video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#111;border-radius:8px}
+.reference-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.reference-video{margin:0;background:#fff;border:1px solid #e2e2de;border-radius:12px;padding:14px}
+.reference-video figcaption{font-size:14px;font-weight:600;margin-top:10px}
+@media(max-width:700px){.video-block{padding:16px 14px}.reference-grid{grid-template-columns:1fr}}
+/* 연구과제 정보 (2026-11-30): 모든 화면 하단 */
+.funding-info{max-width:1370px;margin:0 auto;padding:22px 56px 36px;border-top:1px solid #dfe2d7;font-size:11px;line-height:1.8;color:#000}
+.funding-info p{margin:0}
+@media(max-width:700px){.funding-info{padding:18px 20px 28px;font-size:10px}}
+/* 전문가 평가 버튼 (2026-11-30) */
+.evaluation-block{background:#fff;border:1px solid #e2e2de;border-radius:14px;padding:24px;margin:10px 0 29px;text-align:center}
+.evaluation-button{display:inline-block;background:#1429a0;color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:14px 30px;border-radius:8px}
+.evaluation-button:hover{background:#0f1f7a}
+.evaluation-note{font-size:12px;line-height:1.8;margin-top:14px;color:#000}
+/* 메인 화면 영상 안내 (2026-11-30) */
+.video-notice{background:#eef1fa;border-left:4px solid #1429a0;border-radius:8px;padding:14px 18px;margin:0 0 30px;font-size:14px;line-height:1.8}
+.video-notice b{display:block;color:#1429a0;margin-bottom:2px}
+.video-notice p{margin:0}
+.video-notice a{color:#1429a0;font-weight:700}
+/* 물리적 지원 로봇 아이콘 (2026-12-03): 리쿠와 같은 동그란 아이콘 */
+.support-robot{display:flex;align-items:flex-start;gap:11px;margin:14px 0 18px 0;padding:0;border-left:0}
+.support-robot-body{flex:1;min-width:0;padding:12px 16px;background:#fbf7e6;border:1px solid #efe4b8;border-radius:2px 14px 14px 14px}
+.support-avatar img{display:block;width:100%;height:100%;object-fit:cover}
+.support-robot-key{gap:10px}
+@media(max-width:700px){.support-robot{margin-left:0;gap:8px}.support-robot-body{padding:10px 12px}}
+/* 톤앤매너 정리 (2026-12-03): 추가 요소를 사이트 기본색(흰 카드·#eadfd5 테두리·#1b4937 초록)에 맞춤 */
+.video-notice{background:#fff;border:1px solid #eadfd5;border-left:1px solid #eadfd5;border-radius:14px;padding:20px 26px}
+.video-notice b{color:#000;font-size:15px;margin-bottom:6px}
+.video-notice ul{margin:0;padding-left:18px}
+.video-notice li{margin:2px 0}
+.video-notice strong{font-weight:700}
+.video-notice a{color:#1b4937;font-weight:700}
+.evaluation-block{border-color:#eadfd5}
+.evaluation-button{background:#1b4937}
+.evaluation-button:hover{background:#133628}
+.reference-video{border-color:#eadfd5}
+@media(max-width:700px){.video-notice{padding:16px 18px}}
